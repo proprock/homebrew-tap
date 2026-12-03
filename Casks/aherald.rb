@@ -1,6 +1,6 @@
 cask "aherald" do
-  version "0.20.0"
-  sha256 "7d4165e52207d138a4e2117ebbbd153d23790b6b12e855da852150c93cdc79f9"
+  version "0.21.0"
+  sha256 "a541769bda83555d295000ef618e9accb664343342932e263836e74904c2ca65"
 
   url "https://github.com/proprock/aHerald/releases/download/v#{version}/aherald-v#{version}-macos-arm64.dmg"
   name "aHerald"
